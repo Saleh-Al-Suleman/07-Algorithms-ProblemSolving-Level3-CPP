@@ -66,3 +66,10 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Visual Studio cache and build folders
+.vs/
+x64/
+x86/
+Debug/
+Release/
