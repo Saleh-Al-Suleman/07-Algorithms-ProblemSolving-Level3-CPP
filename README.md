@@ -10,8 +10,8 @@ The goal of this repository is to improve my algorithmic thinking, master two-di
 | Folder | Topic / Concept | Status |
 | :--- | :--- | :---: |
 | 🔢 **[01-Matrices-Fundamentals](./01-Matrices-Fundamentals)** | Generating `3x3` random matrices, calculating row/column sums, and matrix transposition (Problems #01–#10). | ✅ Completed |
-| ⚖️ **[02-Matrices-Operations](./02-Matrices-Operations)** | Matrix multiplication, equality checks, identity/scalar matrices, palindrome, and min/max elements (Problems #11–#20). | 🔄 In Progress |
-| 🔤 **[03-Strings-Basics](./03-Strings-Basics)** | Fibonacci series, extracting first letters, case conversion, and character/vowel counting (Problems #21–#30). | ⏳ Pending |
+| ⚖️ **[02-Matrices-Operations](./02-Matrices-Operations)** | Matrix multiplication, equality checks, identity/scalar matrices, palindrome, and min/max elements (Problems #11–#20). | ✅ Completed |
+| 🔤 **[03-Strings-Basics](./03-Strings-Basics)** | Fibonacci series, extracting first letters, case conversion, and character/vowel counting (Problems #21–#30). | 🔄 In Progress |
 | ✂️ **[04-Strings-Advanced](./04-Strings-Advanced)** | Printing and counting words, trimming spaces, splitting, joining, and reversing words (Problems #31–#40). | ⏳ Pending |
 | 💾 **[05-Strings-And-Files](./05-Strings-And-Files)** | Custom word replacement, removing punctuation, and managing client records in text files (Problems #41–#51). | ⏳ Pending |
 | 🏦 **[06-Bank-Project-1](./06-Bank-Project-1)** | **Bank Management System:** Full CRUD application persisted in text files. | ⏳ Pending |
@@ -24,6 +24,7 @@ The goal of this repository is to improve my algorithmic thinking, master two-di
 * **2D Array Fundamentals:** Using nested `for` loops to populate, traverse, and format `3x3` matrices cleanly.
 * **Row & Column Traversal:** Isolating row-wise (`Matrix[Row][j]`) and column-wise (`Matrix[i][Col]`) calculations into reusable helper functions.
 * **Matrix Transformations:** Implementing matrix transposition (`Matrix[j][i]`), element-wise multiplication, and dynamic middle row/column extraction.
+* **Matrix Validation & Algorithms:** Checking matrix equality vs. typicality, validating diagonal properties (Identity and Scalar), detecting sparse/palindrome matrices, and optimizing search with early returns.
 
 ---
 
@@ -73,11 +74,55 @@ The goal of this repository is to improve my algorithmic thinking, master two-di
     <img width="946" height="417" alt="Less#10" src="https://github.com/user-attachments/assets/facc61db-660f-499f-92c0-6a4212fadf83" />
 
 - **Problems #11 to #20 - Matrix Comparisons & Mathematical Operations:**
-  Currently working on matrix equality checks, identity/scalar matrices, palindrome verification, and finding min/max elements.
+  Implemented matrix comparison algorithms, diagonal and structural validations, element frequency and intersection checks, min/max search, and horizontal palindrome verification:
+
+  * **Problem #11 - Check Matrices Equality:** Comparing the total sum of two `3x3` random matrices to verify equality.
+
+    <img width="806" height="563" alt="Less#11" src="https://github.com/user-attachments/assets/88a072b6-3320-432b-8c81-eee2f7ba8056" />
+
+  * **Problem #12 - Check Typical Matrices:** Comparing every element position-by-position (`Matrix1[i][j] == Matrix2[i][j]`) across two matrices.
+
+    <img width="1045" height="575" alt="Less#12" src="https://github.com/user-attachments/assets/08b3d34b-4aa5-4e07-91e0-58d5a27c1745" />
+
+  * **Problem #13 - Check Identity Matrix:** Validating that main diagonal elements equal `1` while all other elements equal `0`.
+
+    <img width="912" height="388" alt="Less#13" src="https://github.com/user-attachments/assets/a67b85c5-e8bf-46b0-b746-e37cb8908217" />
+
+  * **Problem #14 - Check Scalar Matrix:** Validating that all main diagonal elements share the same constant value while all other elements equal `0`.
+
+    <img width="901" height="413" alt="Less#14" src="https://github.com/user-attachments/assets/90632823-6a15-4d52-8286-2388ee6396d2" />
+
+  * **Problem #15 - Count Number in Matrix:** Counting the exact occurrences of a user-specified number inside a `3x3` matrix.
+
+    <img width="900" height="477" alt="Less#15" src="https://github.com/user-attachments/assets/70307b38-7063-4a35-a576-a5b6a9627952" />
+
+  * **Problem #16 - Check Sparse Matrix:** Determining whether zeros make up at least half of the matrix elements.
+
+    <img width="873" height="388" alt="Less#16" src="https://github.com/user-attachments/assets/aef0eb7a-3590-46b0-8105-6b464c011cdb" />
+
+  * **Problem #17 - Number Exists in Matrix:** Searching for a target number in a matrix with early exit upon finding a match.
+
+    <img width="1028" height="551" alt="Less#17" src="https://github.com/user-attachments/assets/216c0089-7d2a-477a-8e3f-1d3918cd0738" />
+
+  * **Problem #18 - Intersected Numbers in Matrices:** Finding and printing common numbers present in both `3x3` matrices.
+
+    <img width="935" height="630" alt="Less#18" src="https://github.com/user-attachments/assets/468618b5-8600-41f8-aac7-b7e944d15f8d" />
+
+  * **Problem #19 - Min and Max Number in Matrix:** Scanning a `3x3` matrix to find its minimum and maximum values.
+
+    <img width="913" height="488" alt="Less#19" src="https://github.com/user-attachments/assets/4fe691c7-fafc-45f7-b8ab-fdcd30d510cc" />
+
+  * **Problem #20 - Palindrome Matrix:** Verifying horizontal symmetry across each row (`Matrix[i][j] == Matrix[i][Cols - 1 - j]`).
+
+    <img width="918" height="390" alt="Less#20" src="https://github.com/user-attachments/assets/3771eb17-a48c-4fa1-8c46-f5a0687711da" />
+
+- **Problems #21 to #30 - Fibonacci Series & Basic String Manipulation:**
+  Currently working on Fibonacci sequences, extracting first letters of words, character case conversion, and counting characters and vowels.
+
 
 ---
 
 ## 📊 Course Progress Summary
-* **Status:** 🔄 In Progress (Module 2 of 7)
-* **Problems Solved:** `10 / 51`
+* **Status:** 🔄 In Progress (Module 3 of 7)
+* **Problems Solved:** `20 / 51`
 * **Projects Completed:** `0 / 2`
