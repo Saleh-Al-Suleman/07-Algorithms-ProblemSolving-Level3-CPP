@@ -11,8 +11,8 @@ The goal of this repository is to improve my algorithmic thinking, master two-di
 | :--- | :--- | :---: |
 | 🔢 **[01-Matrices-Fundamentals](./01-Matrices-Fundamentals)** | Generating `3x3` random matrices, calculating row/column sums, and matrix transposition (Problems #01–#10). | ✅ Completed |
 | ⚖️ **[02-Matrices-Operations](./02-Matrices-Operations)** | Matrix multiplication, equality checks, identity/scalar matrices, palindrome, and min/max elements (Problems #11–#20). | ✅ Completed |
-| 🔤 **[03-Strings-Basics](./03-Strings-Basics)** | Fibonacci series, extracting first letters, case conversion, and character/vowel counting (Problems #21–#30). | 🔄 In Progress |
-| ✂️ **[04-Strings-Advanced](./04-Strings-Advanced)** | Printing and counting words, trimming spaces, splitting, joining, and reversing words (Problems #31–#40). | ⏳ Pending |
+| 🔤 **[03-Strings-Basics](./03-Strings-Basics)** | Fibonacci series, extracting first letters, case conversion, and character/vowel counting (Problems #21–#30). | ✅ Completed |
+| ✂️ **[04-Strings-Advanced](./04-Strings-Advanced)** | Printing and counting words, trimming spaces, splitting, joining, and reversing words (Problems #31–#40). | 🔄 In Progress |
 | 💾 **[05-Strings-And-Files](./05-Strings-And-Files)** | Custom word replacement, removing punctuation, and managing client records in text files (Problems #41–#51). | ⏳ Pending |
 | 🏦 **[06-Bank-Project-1](./06-Bank-Project-1)** | **Bank Management System:** Full CRUD application persisted in text files. | ⏳ Pending |
 | 💳 **[07-Bank-Project-2-Extension](./07-Bank-Project-2-Extension)** | **Bank System Extension:** Adding a Transactions menu (Deposit, Withdraw, and Total Balances). | ⏳ Pending |
@@ -25,6 +25,8 @@ The goal of this repository is to improve my algorithmic thinking, master two-di
 * **Row & Column Traversal:** Isolating row-wise (`Matrix[Row][j]`) and column-wise (`Matrix[i][Col]`) calculations into reusable helper functions.
 * **Matrix Transformations:** Implementing matrix transposition (`Matrix[j][i]`), element-wise multiplication, and dynamic middle row/column extraction.
 * **Matrix Validation & Algorithms:** Checking matrix equality vs. typicality, validating diagonal properties (Identity and Scalar), detecting sparse/palindrome matrices, and optimizing search with early returns.
+*  **Recursion vs. Iteration:** Implementing Fibonacci sequences using both loops and tail recursion (`O(n)`).
+* **String & Character Manipulation:** Tracking word boundaries with boolean flags (`isFirstLetter`), converting and inverting character cases via `<cctype>`, and designing flexible `enum`-based counting functions.
 
 ---
 
@@ -117,12 +119,56 @@ The goal of this repository is to improve my algorithmic thinking, master two-di
     <img width="918" height="390" alt="Less#20" src="https://github.com/user-attachments/assets/3771eb17-a48c-4fa1-8c46-f5a0687711da" />
 
 - **Problems #21 to #30 - Fibonacci Series & Basic String Manipulation:**
-  Currently working on Fibonacci sequences, extracting first letters of words, character case conversion, and counting characters and vowels.
+  Implemented iterative and recursive Fibonacci series, word boundary detection, character case transformations, and character frequency counting:
 
+  * **Problem #21 - Fibonacci Series (Using Loop):** Generating the Fibonacci sequence iteratively using two tracking variables (`Prev1` and `Prev2`).
+
+    <img width="1015" height="263" alt="Less#21" src="https://github.com/user-attachments/assets/61d0a4f3-b5fa-4e2e-863b-16a0ac6d8283" />
+
+  * **Problem #22 - Fibonacci Series (Using Recursion):** Generating the Fibonacci sequence recursively by passing previous terms as parameters.
+
+    <img width="1039" height="271" alt="Less#22" src="https://github.com/user-attachments/assets/88e34afb-d828-40ea-915d-525c89793bae" />
+
+  * **Problem #23 - Print First Letter of Each Word:** Detecting word boundaries using a boolean flag to print the initial character of every word.
+
+    <img width="1337" height="615" alt="Less#23" src="https://github.com/user-attachments/assets/c5a73885-b4b8-4e22-b23e-53327ee19692" />
+
+  * **Problem #24 - Upper First Letter of Each Word:** Capitalizing the first letter of each word using `toupper()`.
+
+    <img width="988" height="317" alt="Less#24" src="https://github.com/user-attachments/assets/a70b58e3-71ec-45ae-91cb-3669c3cf1e81" />
+
+  * **Problem #25 - Lower First Letter of Each Word:** Converting the first letter of each word to lowercase using `tolower()`.
+
+    <img width="1131" height="321" alt="Less#25" src="https://github.com/user-attachments/assets/a7ab1498-c197-497a-918a-7e44301f4f0f" />
+
+  * **Problem #26 - Upper/Lower All Letters of a String:** Converting an entire string to uppercase and lowercase.
+
+    <img width="1252" height="377" alt="Less#26" src="https://github.com/user-attachments/assets/17fa8966-77e2-44c5-a783-487f24bf2a84" />
+
+  * **Problem #27 - Invert Character Case:** Inverting a single character's case using `isupper()`, `tolower()`, and `toupper()`.
+
+    <img width="954" height="305" alt="Less#27-1" src="https://github.com/user-attachments/assets/a9fb3af7-93b0-455e-93ae-2f4683e95716" />
+
+    <img width="908" height="308" alt="Less#27-2" src="https://github.com/user-attachments/assets/125a485c-6084-4141-8ae7-1afb026f98ba" />
+
+  * **Problem #28 - Invert All Letters Case:** Iterating through a string to invert the case of every letter.
+
+    <img width="1138" height="291" alt="Less#28" src="https://github.com/user-attachments/assets/4ba79365-5359-41a9-a8ac-f2a48132c322" />
+
+  * **Problem #29 - Count Small/Capital Letters:** Counting uppercase, lowercase, and total characters using both dedicated loops and a generic `enum`-based function.
+
+    <img width="1525" height="477" alt="Less#29" src="https://github.com/user-attachments/assets/dd3b43a9-ee85-43c7-aecc-6b809689f356" />
+
+  * **Problem #30 - Count Letter:** Counting exact occurrences of a user-specified character in a string.
+
+    <img width="1647" height="320" alt="Less#30" src="https://github.com/user-attachments/assets/1cfe2d70-0c58-4d4a-8a8e-02a4a81825de" />
+
+- **Problems #31 to #40 - Advanced String Parsing (`Split` & `Join`):**
+  Currently working on case-insensitive character counting, vowel detection, word counting, space trimming, and splitting/joining strings.
 
 ---
 
 ## 📊 Course Progress Summary
-* **Status:** 🔄 In Progress (Module 3 of 7)
-* **Problems Solved:** `20 / 51`
+* **Status:** 🔄 In Progress (Module 4 of 7)
+* **Problems Solved:** `30 / 51`
 * **Projects Completed:** `0 / 2`
