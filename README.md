@@ -12,8 +12,8 @@ The goal of this repository is to improve my algorithmic thinking, master two-di
 | 🔢 **[01-Matrices-Fundamentals](./01-Matrices-Fundamentals)** | Generating `3x3` random matrices, calculating row/column sums, and matrix transposition (Problems #01–#10). | ✅ Completed |
 | ⚖️ **[02-Matrices-Operations](./02-Matrices-Operations)** | Matrix multiplication, equality checks, identity/scalar matrices, palindrome, and min/max elements (Problems #11–#20). | ✅ Completed |
 | 🔤 **[03-Strings-Basics](./03-Strings-Basics)** | Fibonacci series, extracting first letters, case conversion, and character/vowel counting (Problems #21–#30). | ✅ Completed |
-| ✂️ **[04-Strings-Advanced](./04-Strings-Advanced)** | Printing and counting words, trimming spaces, splitting, joining, and reversing words (Problems #31–#40). | 🔄 In Progress |
-| 💾 **[05-Strings-And-Files](./05-Strings-And-Files)** | Custom word replacement, removing punctuation, and managing client records in text files (Problems #41–#51). | ⏳ Pending |
+| ✂️ **[04-Strings-Advanced](./04-Strings-Advanced)** | Printing and counting words, trimming spaces, splitting, joining, and reversing words (Problems #31–#40). | ✅ Completed |
+| 💾 **[05-Strings-And-Files](./05-Strings-And-Files)** | Custom word replacement, removing punctuation, and managing client records in text files (Problems #41–#51). | 🔄 In Progress |
 | 🏦 **[06-Bank-Project-1](./06-Bank-Project-1)** | **Bank Management System:** Full CRUD application persisted in text files. | ⏳ Pending |
 | 💳 **[07-Bank-Project-2-Extension](./07-Bank-Project-2-Extension)** | **Bank System Extension:** Adding a Transactions menu (Deposit, Withdraw, and Total Balances). | ⏳ Pending |
 
@@ -27,6 +27,7 @@ The goal of this repository is to improve my algorithmic thinking, master two-di
 * **Matrix Validation & Algorithms:** Checking matrix equality vs. typicality, validating diagonal properties (Identity and Scalar), detecting sparse/palindrome matrices, and optimizing search with early returns.
 *  **Recursion vs. Iteration:** Implementing Fibonacci sequences using both loops and tail recursion (`O(n)`).
 * **String & Character Manipulation:** Tracking word boundaries with boolean flags (`isFirstLetter`), converting and inverting character cases via `<cctype>`, and designing flexible `enum`-based counting functions.
+* **String Parsing & Serialization Utilities:** Building reusable `SplitString`, `TrimLeft`/`TrimRight`/`Trim`, and overloaded `JoinString` functions to tokenize and reconstruct text data.
 
 ---
 
@@ -164,11 +165,56 @@ The goal of this repository is to improve my algorithmic thinking, master two-di
     <img width="1647" height="320" alt="Less#30" src="https://github.com/user-attachments/assets/1cfe2d70-0c58-4d4a-8a8e-02a4a81825de" />
 
 - **Problems #31 to #40 - Advanced String Parsing (`Split` & `Join`):**
-  Currently working on case-insensitive character counting, vowel detection, word counting, space trimming, and splitting/joining strings.
+  Implemented case-insensitive character matching, vowel detection and extraction, string tokenization (`SplitString`), whitespace trimming, and overloaded string joining:
+
+  * **Problem #31 - Count Letter (Match Case):** Counting character occurrences with an optional `MatchCase` boolean parameter.
+
+    <img width="1277" height="428" alt="Less#31" src="https://github.com/user-attachments/assets/d659bb23-9fd8-4c64-a53c-9c7c95a97fc3" />
+
+  * **Problem #32 - Is Vowel?:** Checking whether a character is a vowel (`a, e, i, o, u`) regardless of case.
+
+    <img width="753" height="340" alt="Less#32-1" src="https://github.com/user-attachments/assets/8611f076-7122-4fdf-8e0a-c0e78dcad5a9" />
+
+    <img width="802" height="348" alt="Less#32-2" src="https://github.com/user-attachments/assets/762455db-2ce7-4608-a6ef-8f2dfdd32c0d" />
+
+  * **Problem #33 - Count Vowels:** Counting total vowel characters inside a given string.
+
+    <img width="673" height="272" alt="Less#33" src="https://github.com/user-attachments/assets/84923812-e5c4-4c41-a524-7c04262a1f0c" />
+
+  * **Problem #34 - Print All Vowels in String:** Extracting and displaying all vowels found in a string.
+
+    <img width="1002" height="263" alt="Less#34" src="https://github.com/user-attachments/assets/0effeec6-0b0c-4fb5-8361-9345c2ce6df7" />
+
+  * **Problem #35 - Print Each Word in String:** Parsing and printing individual words using `find()` and `substr()`.
+
+    <img width="954" height="558" alt="Less#35" src="https://github.com/user-attachments/assets/8e0417f8-a273-4f9a-9022-e201a10d0182" />
+
+  * **Problem #36 - Count Each Word in String:** Counting the total number of words separated by delimiters.
+
+    <img width="1282" height="308" alt="Less#36" src="https://github.com/user-attachments/assets/f55aa27d-05b5-4eb1-a7be-8cc013b451ee" />
+
+  * **Problem #37 - Split String into Vector:** Tokenizing a string by a custom delimiter into a `std::vector<string>`.
+
+    <img width="1262" height="648" alt="Less#37" src="https://github.com/user-attachments/assets/73d90478-122d-4d6a-94f6-a95af2d5cea6" />
+
+  * **Problem #38 - TrimLeft, TrimRight, Trim:** Stripping leading and trailing whitespace characters from strings.
+
+    <img width="813" height="358" alt="Less#38" src="https://github.com/user-attachments/assets/8429c2dd-2de4-459b-916b-8e71f95511d8" />
+
+  * **Problem #39 - Join String (Vector):** Concatenating a `std::vector<string>` into a single delimited string.
+
+    <img width="709" height="296" alt="Less#39" src="https://github.com/user-attachments/assets/dd92562d-0155-4f49-bce4-99c1d3a3b7ab" />
+
+  * **Problem #40 - Join String (Overloading):** Overloading `JoinString` to concatenate standard C++ string arrays.
+
+    <img width="706" height="225" alt="Less#40" src="https://github.com/user-attachments/assets/cf402a54-c15d-4b50-8cab-0ef4c1462cb3" />
+
+- **Problems #41 to #51 - String Replacement & File-Based Client Records:**
+  Currently working on reversing words, custom word replacement, punctuation removal, and file-based CRUD operations.
 
 ---
 
 ## 📊 Course Progress Summary
-* **Status:** 🔄 In Progress (Module 4 of 7)
-* **Problems Solved:** `30 / 51`
+* **Status:** 🔄 In Progress (Module 5 of 7)
+* **Problems Solved:** `40 / 51`
 * **Projects Completed:** `0 / 2`
